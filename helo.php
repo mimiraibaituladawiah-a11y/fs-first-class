@@ -13,7 +13,7 @@ $berat = 40; // float, atau nombor perpuluhan
 $isStudent = true; // boolean, atau benar / salah
 
 #You can also include HTML tags inside echo
-echo "<h1>Welcome to PHP Programming</h1>";
+echo "<h1>Welcome to Full Stack Web Development Class</h1>";
 echo "<br>";
 echo "<h2> Selamat Datang $nama</h2>";
 
